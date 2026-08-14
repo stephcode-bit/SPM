@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Service Project Manager Program — Lead delivery in 6 weeks</title>
+<meta name="description" content="A 6-week cohort-based fellowship that turns order-takers into service project leaders. Take any idea and build it into a tangible, income-generating or impact-driven service in 6 weeks." />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<meta property="og:title" content="Service Project Manager Program" />
+<meta property="og:description" content="Turn ideas into delivered services. A 6-week cohort-based fellowship for emerging service project leaders." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header class="header">
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="Service Project Manager Program home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M17 7c-1.3-1.1-3-1.6-4.6-1.6-2.7 0-4.5 1.4-4.5 3.4 0 4.5 8 3 8 5.6 0 1-1 1.6-2.6 1.6-1.6 0-3-.6-4-1.6" stroke="#d4a017" stroke-width="2" stroke-linecap="round"/></svg>
+      </span>
+      <span>SPM<small></small></span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="#who">Who it's for</a></li>
+        <li><a href="#outcomes">Outcomes</a></li>
+        <li><a href="#curriculum">Curriculum</a></li>
+        <li><a href="#process">How it works</a></li>
+        <li><a href="#pricing">Cost</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a href="#apply" class="btn btn-primary">Apply now</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#who">Who it's for</a></li>
+      <li><a href="#outcomes">Outcomes</a></li>
+      <li><a href="#curriculum">Curriculum</a></li>
+      <li><a href="#process">How it works</a></li>
+      <li><a href="#mentors">Mentors</a></li>
+      <li><a href="#pricing">Cost</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#apply" class="btn btn-primary">Apply now</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.4 6.9H22l-6 4.3 2.3 7-6.3-4.6L5.7 20l2.3-7-6-4.3h7.6z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        6-week cohort-based fellowship
+      </span>
+      <h1>Stop waiting for permission. Start leading delivery.</h1>
+      <p class="lead">The Service Project Manager Program turns order-takers into service project leaders. Take any idea — yours or someone else's — and build it into a tangible, income-generating or impact-driven service in six weeks.</p>
+      <div class="hero-cta">
+        <a href="#apply" class="btn btn-primary btn-lg">Apply for the next cohort
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#curriculum" class="btn btn-ghost btn-lg">See the 6 weeks</a>
+      </div>
+      <div class="hero-proof">
+        <div class="stat"><b>6</b><span>weeks, one real project</span></div>
+        <div class="stat"><b>1</b><span>portfolio-ready service</span></div>
+        <div class="stat"><b>&infin;</b><span>network of leaders &amp; mentors</span></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="count-card">
+        <span class="ck-label">
+          <svg viewBox="0 0 24 24" fill="none" width="15" height="15"><circle cx="12" cy="13" r="8" stroke="currentColor" stroke-width="1.8"/><path d="M12 9v4l2.5 2M9 2h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          Next cohort begins
+        </span>
+        <h3 id="cohort-date">Loading…</h3>
+        <p class="ck-sub">Applications close when the cohort fills. Rolling review.</p>
+        <div class="countdown" role="timer" aria-label="Countdown to next cohort">
+          <div class="ck-unit"><b id="ck-days">--</b><span>Days</span></div>
+          <div class="ck-unit"><b id="ck-hrs">--</b><span>Hrs</span></div>
+          <div class="ck-unit"><b id="ck-min">--</b><span>Min</span></div>
+          <div class="ck-unit"><b id="ck-sec">--</b><span>Sec</span></div>
+        </div>
+        <div class="spots"><span class="spots-dot" aria-hidden="true"></span> Only <strong id="spots-left" style="margin:0 4px">--</strong> seats left this cohort</div>
+        <a href="#apply" class="btn btn-gold" style="width:100%">Claim your seat</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Who it's for ===== -->
+<section class="section" id="who">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M17 20v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9.5 10a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM22 20v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Who it's for
+      </span>
+      <h2>Built for people ready to lead — with or without the title</h2>
+      <p>If you're tired of waiting to be picked, this is your room. You bring the drive; we bring the structure, mentors, and a real project to prove it on.</p>
+    </div>
+    <div class="grid g-3">
+      <div class="card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l2.5 2.5M16.5 16.5L19 19M19 5l-2.5 2.5M7.5 16.5L5 19" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.7"/></svg></div>
+        <h3>Aspiring project managers</h3>
+        <p>You've been running things unofficially for years. It's time to lead delivery with a method — and a title that follows the work.</p>
+      </div>
+      <div class="card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>NYSC members &amp; graduates</h3>
+        <p>Turn your service year — or your first year out — into a delivered project you can show any employer or donor.</p>
+      </div>
+      <div class="card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2l1.8 5.5H19l-4.4 3.3 1.7 5.4L12 12.9 7.7 16.2l1.7-5.4L5 7.5h5.2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 20h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+        <h3>Creatives, ushers &amp; community leaders</h3>
+        <p>You already coordinate people and moments. Learn to package that instinct into a service that earns and lasts.</p>
+      </div>
+    </div>
+    <div class="grid g-3" style="margin-top:22px">
+      <div class="who-tag reveal"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> No title required to start</div>
+      <div class="who-tag reveal"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> No prior PM experience needed</div>
+      <div class="who-tag reveal"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Ready to lead, not just help</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Outcomes ===== -->
+<section class="section outcomes" id="outcomes">
+  <div class="wrap">
+    <div class="grid g-2" style="align-items:center;gap:56px">
+      <div class="section-head reveal" style="margin-bottom:0">
+        <span class="eyebrow">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3 8-8M21 12v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h11" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          What you walk away with
+        </span>
+        <h2>Six weeks in, you have proof — not just a certificate</h2>
+        <p>Every fellow leaves with something tangible to point to and the toolkit to do it again, on their own terms.</p>
+      </div>
+      <ul class="out-list reveal">
+        <li>
+          <span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><b>A portfolio project with real results</b><span>A delivered service with outcomes you can show employers and donors — not a mock case study.</span></div>
+        </li>
+        <li>
+          <span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><b>A leadership toolkit that travels</b><span>Planning, stakeholder management, working with data, and clear comms — the skills delivery actually runs on.</span></div>
+        </li>
+        <li>
+          <span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><b>A network of service leaders &amp; mentors</b><span>Other builders in your corner and mentors who've shipped, long after the six weeks end.</span></div>
+        </li>
+        <li>
+          <span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><b>Features &amp; recognition</b><span>Standout projects are featured and recognised across the program's community and partners.</span></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Curriculum ===== -->
+<section class="section" id="curriculum">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="17" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M3 9h18M8 2v4M16 2v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        The 6 weeks
+      </span>
+      <h2>From idea to a delivered service — one week at a time</h2>
+      <p>Each week ends with something built. You're not studying project management; you're running a real project with support.</p>
+    </div>
+    <div class="weeks">
+      <div class="week reveal">
+        <div class="week-no"><span>Week</span><b>1</b></div>
+        <div class="week-body"><h3>Find &amp; frame the service</h3><p>Pick an idea — yours or someone else's — and shape it into a clear, deliverable service with a real audience and a why.</p></div>
+      </div>
+      <div class="week reveal">
+        <div class="week-no"><span>Week</span><b>2</b></div>
+        <div class="week-body"><h3>Plan the delivery</h3><p>Scope, milestones, and a working plan. Learn to break big intentions into a timeline you can actually run.</p></div>
+      </div>
+      <div class="week reveal">
+        <div class="week-no"><span>Week</span><b>3</b></div>
+        <div class="week-body"><h3>Stakeholders &amp; resources</h3><p>Map who matters, line up support, and manage the people and partners your service depends on.</p></div>
+      </div>
+      <div class="week reveal">
+        <div class="week-no"><span>Week</span><b>4</b></div>
+        <div class="week-body"><h3>Build &amp; deliver</h3><p>Execution week. Put the service in front of real people, handle what breaks, and keep delivery moving.</p></div>
+      </div>
+      <div class="week reveal">
+        <div class="week-no"><span>Week</span><b>5</b></div>
+        <div class="week-body"><h3>Measure with data</h3><p>Track what happened, read the numbers honestly, and turn results into a story stakeholders trust.</p></div>
+      </div>
+      <div class="week reveal">
+        <div class="week-no"><span>Week</span><b>6</b></div>
+        <div class="week-body"><h3>Present &amp; get recognised</h3><p>Package the project, present outcomes, and add a portfolio-ready service to your name. Top projects get featured.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Process ===== -->
+<section class="section process" id="process">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 0 1 8-8 8 8 0 0 1 8 8M12 12l4-2M8 20a8 8 0 0 0 8 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        How it works
+      </span>
+      <h2>A simple path from apply to portfolio</h2>
+      <p>Cohort-based, high-support, and built around one thing: you finishing with a service you led end to end.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="num">1</div><h3>Apply</h3><p>Tell us about you and the idea you want to lead. Rolling review — apply before seats fill.</p></div>
+      <div class="step reveal"><div class="num">2</div><h3>Get matched</h3><p>Join a cohort and get paired with mentors and peers who fit your project and pace.</p></div>
+      <div class="step reveal"><div class="num">3</div><h3>Build weekly</h3><p>Work through the six weeks with live sessions, check-ins, and accountability that keeps you shipping.</p></div>
+      <div class="step reveal"><div class="num">4</div><h3>Deliver &amp; show</h3><p>Launch your service, measure results, and present a portfolio project with your name on it.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Mentors ===== -->
+<section class="section" id="mentors">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">
+        <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.7"/><path d="M4 20a8 8 0 0 1 16 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        Mentors &amp; facilitators
+      </span>
+      <h2>Guided by people who've actually delivered</h2>
+      <p>Practitioners from service delivery, community programs, and operations — in your corner every week.</p>
+    </div>
+    <div class="grid g-3">
+      <div class="card mentor reveal"><div class="ph">GW</div><h3>Gloriouswills Team</h3><div class="role">Program Partners</div><p>Ushering &amp; service delivery leaders anchoring the program's community and standards.</p></div>
+      <div class="card mentor reveal"><div class="ph">PM</div><h3>Delivery Mentors</h3><div class="role">Project Leadership</div><p>Experienced project managers coaching on planning, scope, and running delivery under pressure.</p></div>
+      <div class="card mentor reveal"><div class="ph">CE</div><h3>Community Experts</h3><div class="role">Stakeholders &amp; Comms</div><p>Leaders who've built audiences and partnerships, guiding your stakeholder and comms work.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Testimonials ===== -->
+<section class="section tests" id="testimonials">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.4 6.9H22l-6 4.3 2.3 7-6.3-4.6L5.7 20l2.3-7-6-4.3h7.6z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        From past fellows
+      </span>
+      <h2>What leading delivery changed for them</h2>
+    </div>
+    <div class="grid g-3">
+      <div class="test-card reveal">
+        <svg class="quote-ic" viewBox="0 0 24 24" fill="currentColor"><path d="M9 7H5a2 2 0 0 0-2 2v4h4v-2H5V9h4V7zm10 0h-4a2 2 0 0 0-2 2v4h4v-2h-2V9h4V7z"/></svg>
+        <blockquote>I stopped waiting to be handed responsibility. By week six I had launched a service and had the results to prove I could lead it.</blockquote>
+        <div class="test-who"><span class="av">AO</span><div><b>Adaeze O.</b><span>NYSC member, Cohort project lead</span></div></div>
+      </div>
+      <div class="test-card reveal">
+        <svg class="quote-ic" viewBox="0 0 24 24" fill="currentColor"><path d="M9 7H5a2 2 0 0 0-2 2v4h4v-2H5V9h4V7zm10 0h-4a2 2 0 0 0-2 2v4h4v-2h-2V9h4V7z"/></svg>
+        <blockquote>The toolkit is the part I still use — planning, stakeholders, comms. I run every gig differently now, and it shows in the outcomes.</blockquote>
+        <div class="test-who"><span class="av">TI</span><div><b>Tunde I.</b><span>Event usher turned coordinator</span></div></div>
+      </div>
+      <div class="test-card reveal">
+        <svg class="quote-ic" viewBox="0 0 24 24" fill="currentColor"><path d="M9 7H5a2 2 0 0 0-2 2v4h4v-2H5V9h4V7zm10 0h-4a2 2 0 0 0-2 2v4h4v-2h-2V9h4V7z"/></svg>
+        <blockquote>My project got featured and it opened doors. The network of other leaders is what I didn't know I needed most.</blockquote>
+        <div class="test-who"><span class="av">CM</span><div><b>Chidinma M.</b><span>Community organiser, Graduate</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Pricing ===== -->
+<section class="section" id="pricing">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        Cost &amp; access
+      </span>
+      <h2>Pick the path that fits your season</h2>
+      <p>We keep the fellowship accessible. Scholarships are available for NYSC members and community leaders who need them.</p>
+    </div>
+    <div class="price-grid">
+      <div class="plan reveal">
+        <span class="tier">Scholarship</span>
+        <div class="amt">Free<small> / by application</small></div>
+        <div class="amt-sub">For eligible NYSC members &amp; community leaders</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Full 6-week program</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Mentor matching</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Needs-based, limited seats</li>
+        </ul>
+        <a href="#apply" class="btn btn-ghost">Apply for scholarship</a>
+      </div>
+      <div class="plan featured reveal">
+        <span class="badge">Most fellows</span>
+        <span class="tier">Fellowship</span>
+        <div class="amt">Cohort fee<small> / one-time</small></div>
+        <div class="amt-sub">Full access to the fellowship &amp; community</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Everything in Scholarship</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Live weekly sessions &amp; check-ins</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Portfolio project support</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Features &amp; recognition</li>
+        </ul>
+        <a href="#apply" class="btn btn-primary">Apply now</a>
+      </div>
+      <div class="plan reveal">
+        <span class="tier">Organisation</span>
+        <div class="amt">Custom<small> / per team</small></div>
+        <div class="amt-sub">Sponsor a group of fellows or a private cohort</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Team or private cohort</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Projects tied to your goals</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Reporting &amp; recognition</li>
+        </ul>
+        <a href="#contact" class="btn btn-ghost">Talk to us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section tests" id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">
+        <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M9.5 9.2a2.5 2.5 0 0 1 4.9.8c0 1.7-2.4 2-2.4 3.5M12 17h.01" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        Frequently asked
+      </span>
+      <h2>Questions, answered</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq">
+        <button class="faq-q" aria-expanded="false"><span>Do I need project management experience to join?</span><span class="pm"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-inner">No. The fellowship is built for people with no title and no formal PM background. If you're ready to lead delivery and willing to do the work each week, you're the right fit.</div></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" aria-expanded="false"><span>What if I don't have my own idea yet?</span><span class="pm"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-inner">That's fine. You can take any idea — yours or someone else's — and build it into a real service. Week one is about finding and framing the right one with support.</div></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" aria-expanded="false"><span>How much time does it take each week?</span><span class="pm"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-inner">Plan for a live weekly session plus time to work on your project. It's designed to run alongside NYSC, a job, or other commitments — the point is steady delivery, not burnout.</div></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" aria-expanded="false"><span>Is it really only six weeks?</span><span class="pm"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-inner">Yes. Six focused weeks take you from idea to a delivered service with results. The network and mentors stay with you well beyond that.</div></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" aria-expanded="false"><span>Are scholarships available?</span><span class="pm"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-inner">Yes — needs-based scholarships are available for eligible NYSC members and community leaders. Choose the scholarship track in your application and we'll review it.</div></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" aria-expanded="false"><span>What do I get at the end?</span><span class="pm"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-inner">A portfolio project with real results, a leadership toolkit you keep using, a network of service leaders and mentors, plus features and recognition for standout work.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Apply ===== -->
+<section class="section apply" id="apply">
+  <div class="wrap">
+    <div class="section-head reveal" style="max-width:760px">
+      <span class="eyebrow">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 2v6h6M9 13l2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Apply to the next cohort
+      </span>
+      <h2>Ready to lead delivery? Apply in two minutes.</h2>
+      <p>Rolling review — the sooner you apply, the better your chance of a seat before the cohort fills.</p>
+    </div>
+    <div class="form-card reveal">
+      <form id="apply-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="ap-name">Full name <span class="req">*</span></label>
+            <input type="text" id="ap-name" name="fullname" required autocomplete="name" />
+            <span class="err">Please enter your name.</span>
+          </div>
+          <div class="field">
+            <label for="ap-email">Email <span class="req">*</span></label>
+            <input type="email" id="ap-email" name="email" required autocomplete="email" />
+            <span class="err">Please enter a valid email.</span>
+          </div>
+          <div class="field">
+            <label for="ap-phone">Phone / WhatsApp <span class="req">*</span></label>
+            <input type="tel" id="ap-phone" name="phone" required autocomplete="tel" />
+            <span class="err">Please enter a contact number.</span>
+          </div>
+          <div class="field">
+            <label for="ap-profile">You are a… <span class="req">*</span></label>
+            <select id="ap-profile" name="profile" required>
+              <option value="">Select one</option>
+              <option>NYSC member</option>
+              <option>Recent graduate</option>
+              <option>Creative</option>
+              <option>Usher</option>
+              <option>Community leader</option>
+              <option>Aspiring project manager</option>
+              <option>Other</option>
+            </select>
+            <span class="err">Please choose one.</span>
+          </div>
+          <div class="field full">
+            <label for="ap-idea">The idea or service you want to lead <span class="req">*</span></label>
+            <textarea id="ap-idea" name="idea" required placeholder="It can be your own idea or someone else's. A sentence or two is enough to start."></textarea>
+            <span class="err">Tell us a little about the idea.</span>
+          </div>
+          <div class="field full">
+            <label for="ap-track">Preferred track</label>
+            <select id="ap-track" name="track">
+              <option>Fellowship (cohort fee)</option>
+              <option>Scholarship (needs-based)</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-foot">
+          <p class="note">By applying you agree to be contacted about your application and the upcoming cohort.</p>
+          <button type="submit" class="btn btn-primary btn-lg">Submit application
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </form>
+      <div class="form-success" id="apply-success" role="status" aria-live="polite">
+        <div class="tick"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3><span id="apply-greet">Your</span> application is in.</h3>
+        <p>We've received it and saved your spot in the review queue. You'll hear from the team by email about next steps and your cohort start date.</p>
+        <div class="ref">Reference: <span id="apply-ref">—</span></div>
+        <p style="margin-top:18px">Your WhatsApp should open automatically. If it didn't, send it directly:</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:14px">
+          <a id="apply-wa" class="btn btn-primary" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            Send on WhatsApp
+          </a>
+          <a id="apply-mail" class="btn btn-ghost" href="#">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="1.7"/><path d="M4 6l8 6 8-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Email it instead
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section class="section" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-info reveal">
+      <span class="eyebrow">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="1.7"/><path d="M4 6l8 6 8-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Get in touch
+      </span>
+      <h2>Questions before you apply?</h2>
+      <p>Reach out about scholarships, organisation cohorts, or anything about the program. We usually reply within a couple of days.</p>
+      <div class="contact-line">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="1.7"/><path d="M4 6l8 6 8-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div><b>Email</b><span>spmprogram@gmail.com</span></div>
+      </div>
+      <div class="contact-line">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+        <div><b>WhatsApp</b><span>+123 456 789 — for applicants &amp; fellows</span></div>
+      </div>
+      <div class="contact-line">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.7"/></svg></span>
+        <div><b>Supported by</b><span>Gloriouswills Ushering Services</span></div>
+      </div>
+    </div>
+    <div class="form-card reveal">
+      <form id="contact-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="ct-name">Name <span class="req">*</span></label>
+            <input type="text" id="ct-name" name="name" required autocomplete="name" />
+            <span class="err">Please enter your name.</span>
+          </div>
+          <div class="field">
+            <label for="ct-email">Email <span class="req">*</span></label>
+            <input type="email" id="ct-email" name="email" required autocomplete="email" />
+            <span class="err">Please enter a valid email.</span>
+          </div>
+          <div class="field full">
+            <label for="ct-subject">Subject</label>
+            <input type="text" id="ct-subject" name="subject" placeholder="Scholarship, organisation cohort, general question…" />
+          </div>
+          <div class="field full">
+            <label for="ct-message">Message <span class="req">*</span></label>
+            <textarea id="ct-message" name="message" required placeholder="How can we help?"></textarea>
+            <span class="err">Please write a short message.</span>
+          </div>
+        </div>
+        <div class="form-foot">
+          <p class="note">We'll only use your details to reply to this message.</p>
+          <button type="submit" class="btn btn-primary btn-lg">Send message
+            <svg viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </form>
+      <div class="form-success" id="contact-success" role="status" aria-live="polite">
+        <div class="tick"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Message sent.</h3>
+        <p>Thanks for reaching out — we've got your message and will reply to your email soon.</p>
+        <p style="margin-top:6px">Your WhatsApp should open automatically. If it didn't, send it directly:</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:14px">
+          <a id="contact-wa" class="btn btn-primary" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            Send on WhatsApp
+          </a>
+          <a id="contact-mail" class="btn btn-ghost" href="#">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="1.7"/><path d="M4 6l8 6 8-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Email it instead
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M17 7c-1.3-1.1-3-1.6-4.6-1.6-2.7 0-4.5 1.4-4.5 3.4 0 4.5 8 3 8 5.6 0 1-1 1.6-2.6 1.6-1.6 0-3-.6-4-1.6" stroke="#d4a017" stroke-width="2" stroke-linecap="round"/></svg>
+          </span>
+          <span>Service Project Manager Program<small>Supported by Gloriouswills Ushering Services</small></span>
+        </a>
+        <p>A 6-week cohort-based fellowship that turns order-takers into service project leaders. Build a real, income-generating or impact-driven service — and the leadership to run it.</p>
+      </div>
+      <div>
+        <h4>Program</h4>
+        <ul>
+          <li><a href="#who">Who it's for</a></li>
+          <li><a href="#curriculum">Curriculum</a></li>
+          <li><a href="#process">How it works</a></li>
+          <li><a href="#mentors">Mentors</a></li>
+          <li><a href="#pricing">Cost &amp; access</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get involved</h4>
+        <ul>
+          <li><a href="#apply">Apply now</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact us</a></li>
+          <li><a href="#pricing">Sponsor a cohort</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> Service Project Manager Program. Supported by Gloriouswills Ushering Services.</span>
+      <div class="socials">
+        <a href="mailto:spmprogram@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="1.8"/><path d="M4 6l8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="https://wa.me/123456789" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></a>
+        <a href="#apply" aria-label="Apply"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
