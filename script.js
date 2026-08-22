@@ -154,8 +154,19 @@
         + "Email: " + (data.email || "") + "\n"
         + "Phone / WhatsApp: " + (data.phone || "") + "\n"
         + "Profile: " + (data.profile || "") + "\n"
-        + "Preferred track: " + (data.track || "") + "\n\n"
-        + "Idea / service to lead:\n" + (data.idea || "") + "\n";
+        + "Current role: " + (data.role || "") + "\n"
+        + "Preferred track: " + (data.track || "") + "\n"
+        + "Heard about us via: " + (data.source || "") + "\n"
+        + "Link to work: " + (data.link || "—") + "\n\n"
+        + "Idea / service to lead:\n" + (data.idea || "") + "\n\n"
+        + "Problem to solve in 5 weeks:\n" + (data.problem || "") + "\n\n"
+        + "3 people most affected:\n" + (data.people || "") + "\n\n"
+        + "Smallest launchable version ($50 + 2 volunteers):\n" + (data.smallest_version || "") + "\n\n"
+        + "Delivered without a title:\n" + (data.delivered_without_title || "") + "\n\n"
+        + "Scarier: asking for help vs presenting publicly:\n" + (data.fear || "") + "\n\n"
+        + "Accountability readiness: " + (data.accountability_score || "") + "/10\n"
+        + (data.accountability_explanation || "") + "\n\n"
+        + "ONE metric of success after Demo Day: " + (data.metric || "") + "\n";
       var mail = mailtoLink(subject, body);
       var wa = whatsappLink(body);
       document.getElementById("apply-mail").href = mail;
