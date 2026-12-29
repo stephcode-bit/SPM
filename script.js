@@ -119,8 +119,7 @@
     });
   });
 
-  var MAIL_URL = "https://formsubmit.co/ajax/serviceprojectmanagers@gmail.com";
-  var SHEET_URL = "https://script.google.com/macros/s/AKfycbxvfLnm12LM67ZrGLd0I8qC1hEebDrZcSl03--6vjdlyk_T14wE8ylW7ZKsUIoO0YUPwA/exec";
+  var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyuO434hGYBCb0Ewr27TqKHpma796UIEXCBjeqKiTQqyXOyP1iELqZ2Sh_4d_oxzqw/exec"; // Google Apps Script: emails and saves each entry
 
   // Emails one submission; calls done() only once the email service accepts it.
   function send(form, subject, fields, done) {
@@ -130,22 +129,14 @@
     button.disabled = true;
     button.textContent = "Sending…";
 
-    if (SHEET_URL) {
-      fetch(SHEET_URL, {
-        method: "POST", mode: "no-cors",
-        body: JSON.stringify({ type: form.id, fields: fields })
-      }).catch(function (err) { console.error("Sheet not updated:", err); });
-    }
-
-    var payload = Object.assign({ _subject: subject, _template: "table" }, fields);
-    fetch(MAIL_URL, {
+    // No custom headers: Apps Script cannot answer a CORS preflight request.
+    fetch(SCRIPT_URL, {
       method: "POST",
-      headers: { "Content-Type": "application/json", "Accept": "application/json" },
-      body: JSON.stringify(payload)
+      body: JSON.stringify({ type: form.id, subject: subject, fields: fields })
     })
       .then(function (res) { return res.json(); })
       .then(function (result) {
-        if (String(result.success) !== "true") throw new Error(result.message);
+        if (!result.ok) throw new Error("Apps Script could not send the email");
         done();
       })
       .catch(function (err) {
