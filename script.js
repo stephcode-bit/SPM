@@ -120,7 +120,7 @@
   });
 
   var MAIL_URL = "https://formsubmit.co/ajax/serviceprojectmanagers@gmail.com";
-  var SHEET_URL = ""; // paste your Google Apps Script web app URL here to log entries
+  var SHEET_URL = "https://script.google.com/macros/s/AKfycbxvfLnm12LM67ZrGLd0I8qC1hEebDrZcSl03--6vjdlyk_T14wE8ylW7ZKsUIoO0YUPwA/exec";
 
   // Emails one submission; calls done() only once the email service accepts it.
   function send(form, subject, fields, done) {
