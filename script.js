@@ -119,13 +119,41 @@
     });
   });
 
-  var MAIL_TO = "spmprogram@gmail.com";
-  var WHATSAPP = "123456789"; // international format, no + or spaces
-  function mailtoLink(subject, body) {
-    return "mailto:" + MAIL_TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-  }
-  function whatsappLink(body) {
-    return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(body);
+  var MAIL_URL = "https://formsubmit.co/ajax/serviceprojectmanagers@gmail.com";
+  var SHEET_URL = ""; // paste your Google Apps Script web app URL here to log entries
+
+  // Emails one submission; calls done() only once the email service accepts it.
+  function send(form, subject, fields, done) {
+    var button = form.querySelector('[type="submit"]');
+    var note = form.querySelector(".note");
+    var label = button.innerHTML;
+    button.disabled = true;
+    button.textContent = "Sending…";
+
+    if (SHEET_URL) {
+      fetch(SHEET_URL, {
+        method: "POST", mode: "no-cors",
+        body: JSON.stringify({ type: form.id, fields: fields })
+      }).catch(function (err) { console.error("Sheet not updated:", err); });
+    }
+
+    var payload = Object.assign({ _subject: subject, _template: "table" }, fields);
+    fetch(MAIL_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(payload)
+    })
+      .then(function (res) { return res.json(); })
+      .then(function (result) {
+        if (String(result.success) !== "true") throw new Error(result.message);
+        done();
+      })
+      .catch(function (err) {
+        console.error("Email not sent:", err);
+        note.setAttribute("role", "alert");
+        note.textContent = "That didn’t send. Please try again, or email serviceprojectmanagers@gmail.com.";
+      })
+      .then(function () { button.disabled = false; button.innerHTML = label; });
   }
   function refCode(prefix) {
     return prefix + "-" + Date.now().toString(36).toUpperCase().slice(-5) + Math.floor(Math.random() * 90 + 10);
@@ -147,31 +175,27 @@
       data.ref = ref; data.submittedAt = new Date().toISOString();
       store("spmp_applications", data);
 
-      var subject = "Fellowship application — " + (data.fullname || "New applicant") + " (" + ref + ")";
-      var body = "New application to the Service Project Manager Program\n\n"
-        + "Reference: " + ref + "\n"
-        + "Name: " + (data.fullname || "") + "\n"
-        + "Email: " + (data.email || "") + "\n"
-        + "Phone / WhatsApp: " + (data.phone || "") + "\n"
-        + "Profile: " + (data.profile || "") + "\n"
-        + "Current role: " + (data.role || "") + "\n"
-        + "Preferred track: " + (data.track || "") + "\n"
-        + "Heard about us via: " + (data.source || "") + "\n"
-        + "Link to work: " + (data.link || "—") + "\n\n"
-        + "Idea / service to lead:\n" + (data.idea || "") + "\n\n"
-        + "Problem to solve in 5 weeks:\n" + (data.problem || "") + "\n\n"
-        + "3 people most affected:\n" + (data.people || "") + "\n\n"
-        + "Smallest launchable version ($50 + 2 volunteers):\n" + (data.smallest_version || "") + "\n\n"
-        + "Delivered without a title:\n" + (data.delivered_without_title || "") + "\n\n"
-        + "Scarier: asking for help vs presenting publicly:\n" + (data.fear || "") + "\n\n"
-        + "Accountability readiness: " + (data.accountability_score || "") + "/10\n"
-        + (data.accountability_explanation || "") + "\n\n"
-        + "ONE metric of success after Demo Day: " + (data.metric || "") + "\n";
-      var mail = mailtoLink(subject, body);
-      var wa = whatsappLink(body);
-      document.getElementById("apply-mail").href = mail;
-      document.getElementById("apply-wa").href = wa;
-
+      var subject = "Fellowship application — " + data.fullname + " (" + ref + ")";
+      send(applyForm, subject, {
+        "Reference": data.ref,
+        "Name": data.fullname,
+        "email": data.email,
+        "Phone / WhatsApp": data.phone,
+        "Profile": data.profile,
+        "Current role": data.role,
+        "Preferred track": data.track,
+        "Heard about us via": data.source,
+        "Link to work": data.link || "—",
+        "Idea / service to lead": data.idea,
+        "Problem to solve": data.problem,
+        "3 people most affected": data.people,
+        "Smallest launchable version": data.smallest_version,
+        "Delivered without a title": data.delivered_without_title,
+        "Asking for help vs presenting": data.fear,
+        "Accountability readiness (1-10)": data.accountability_score,
+        "Score explanation": data.accountability_explanation,
+        "Success metric": data.metric
+      }, function () {
       var success = document.getElementById("apply-success");
       document.getElementById("apply-ref").textContent = ref;
       var name = (data.fullname || "").split(" ")[0];
@@ -179,8 +203,8 @@
       if (greet && name) greet.textContent = name + ", your";
       applyForm.style.display = "none";
       success.classList.add("show");
-      window.open(wa, "_blank", "noopener"); // hand off directly to WhatsApp
       window.scrollTo({ top: document.getElementById("apply").offsetTop - 40, behavior: "smooth" });
+      });
     });
   }
 
@@ -194,21 +218,41 @@
       data.submittedAt = new Date().toISOString();
       store("spmp_messages", data);
 
-      var subject = "Website enquiry" + (data.subject ? " — " + data.subject : "") + " (" + (data.name || "") + ")";
-      var body = "New message from the website\n\n"
-        + "Name: " + (data.name || "") + "\n"
-        + "Email: " + (data.email || "") + "\n"
-        + "Subject: " + (data.subject || "") + "\n\n"
-        + "Message:\n" + (data.message || "") + "\n";
-      var wa = whatsappLink(body);
-      document.getElementById("contact-mail").href = mailtoLink(subject, body);
-      document.getElementById("contact-wa").href = wa;
-
-      contactForm.style.display = "none";
-      document.getElementById("contact-success").classList.add("show");
-      window.open(wa, "_blank", "noopener"); // hand off directly to WhatsApp
+      var subject = "Website enquiry" + (data.subject ? " — " + data.subject : "") + " (" + data.name + ")";
+      send(contactForm, subject, {
+        "Name": data.name,
+        "email": data.email,
+        "Subject": data.subject || "—",
+        "Message": data.message
+      }, function () {
+        contactForm.style.display = "none";
+        document.getElementById("contact-success").classList.add("show");
+      });
     });
   }
+
+  /* ---- Preselect track from pricing CTA ---- */
+  document.querySelectorAll("[data-track]").forEach(function (link) {
+    link.addEventListener("click", function () {
+      document.getElementById("ap-track").value = link.getAttribute("data-track");
+    });
+  });
+
+  /* ---- Leader bios ---- */
+  var bio = document.getElementById("bio");
+  document.querySelectorAll(".more-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var card = btn.closest(".mentor");
+      document.getElementById("bio-photo").innerHTML = card.querySelector(".ph").innerHTML;
+      document.getElementById("bio-name").textContent = card.querySelector("h3").textContent;
+      document.getElementById("bio-role").textContent = card.querySelector(".role").textContent;
+      document.getElementById("bio-text").innerHTML = card.querySelector("template").innerHTML;
+      bio.showModal();
+      bio.scrollTop = 0;
+    });
+  });
+  bio.querySelector(".bio-close").addEventListener("click", function () { bio.close(); });
+  bio.addEventListener("click", function (e) { if (e.target === bio) bio.close(); });
 
   /* ---- Reveal on scroll ---- */
   var io = new IntersectionObserver(function (entries) {
